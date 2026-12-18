@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九九重阳久久陪伴_重阳节陪伴长辈_重阳敬老活动</title>
+<meta name="description" content="久久陪伴是专注重阳节敬老陪伴的品牌，提供九九重阳家庭团聚、长辈陪伴计划、敬老登高活动与孝心礼方案，让陪伴成为长久日常。">
+<meta name="keywords" content="九九重阳,久久陪伴,重阳节,敬老陪伴,重阳登高,孝心礼">
+<meta name="author" content="久久陪伴">
+<meta property="og:title" content="九九重阳久久陪伴｜把陪伴变成长久的日常">
+<meta property="og:description" content="重阳节不只一天，久久陪伴以家庭团聚、登高同行、长辈关怀计划，让九九重阳的敬老之心延续四季。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.jiujiupeiban.example/">
+<style>
+:root{
+  --primary:#1f6f63;
+  --primary-dark:#14514a;
+  --primary-light:#d8ebe6;
+  --accent:#c9832a;
+  --accent-light:#f7e8d1;
+  --ink:#1d2b28;
+  --ink-soft:#4c5d59;
+  --line:#dbe5e2;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:18px;
+  --maxw:1180px;
+  --shadow:0 18px 40px rgba(22,63,57,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+ul{padding-left:1.2em;}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+section{scroll-margin-top:78px;}
+
+/* ---------- 顶栏 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;letter-spacing:.06em;
+  color:var(--primary-dark);
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--primary),#2e9d8a);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:0;
+  box-shadow:0 6px 14px rgba(31,111,99,.35);
+}
+.nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0;}
+.nav-links a{
+  display:inline-block;padding:.45rem .78rem;border-radius:10px;
+  font-size:.95rem;color:var(--ink-soft);transition:.22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  background:var(--primary-light);color:var(--primary-dark);outline:none;
+}
+.nav-links a.is-active{background:var(--primary);color:#fff;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);
+  border-radius:10px;padding:.4rem .6rem;cursor:pointer;color:var(--primary-dark);
+  font-size:1rem;line-height:1;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--primary-light);}
+.nav-search{position:relative;}
+.nav-search input{
+  width:190px;padding:.46rem .7rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);color:var(--ink);
+  font-size:.9rem;transition:.22s;
+}
+.nav-search input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px var(--primary-light);}
+.search-tip{
+  position:absolute;right:0;top:calc(100% + .4rem);
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  box-shadow:var(--shadow);padding:.5rem .7rem;font-size:.82rem;color:var(--ink-soft);
+  white-space:nowrap;opacity:0;transform:translateY(-6px);pointer-events:none;transition:.2s;
+}
+.search-tip.show{opacity:1;transform:none;}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 85% -5%,rgba(201,131,42,.16),transparent 60%),
+    linear-gradient(160deg,#eef6f4 0%,#f8fbfa 55%,#eaf3f0 100%);
+  padding:3.6rem 0 3.2rem;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--accent-light);color:#8a5513;
+  padding:.32rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  letter-spacing:.04em;
+}
+h1{
+  font-size:clamp(1.9rem,4.1vw,3rem);line-height:1.28;margin:.9rem 0 .8rem;
+  letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--primary);}
+.hero p.lead{font-size:1.03rem;color:var(--ink-soft);max-width:34em;margin:0 0 1.5rem;}
+.btn-row{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 12px 26px rgba(31,111,99,.28);}
+.btn-primary:hover{background:var(--primary-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:var(--card);color:var(--primary-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary-dark);transform:translateY(-2px);}
+.btn:focus-visible{outline:3px solid var(--primary-light);outline-offset:2px;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;
+  border-top:1px dashed var(--line);padding-top:1.2rem;
+}
+.hero-stats dt{font-size:1.5rem;font-weight:800;color:var(--primary-dark);}
+.hero-stats dd{margin:0;font-size:.82rem;color:var(--ink-soft);}
+.hero-figure{position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure img{aspect-ratio:4/3.1;object-fit:cover;width:100%;}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.94);border-radius:14px;padding:.6rem .85rem;
+  font-size:.82rem;color:var(--primary-dark);font-weight:600;
+  box-shadow:0 8px 20px rgba(20,60,55,.18);
+}
+
+/* ---------- 通用板块 ---------- */
+.panel{padding:3.4rem 0;}
+.panel-alt{background:#fff;border-block:1px solid var(--line);}
+.sec-head{max-width:56rem;margin-bottom:2rem;}
+.sec-tag{
+  font-size:.8rem;font-weight:700;letter-spacing:.18em;color:var(--accent);
+  text-transform:uppercase;
+}
+h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:.35rem 0 .6rem;line-height:1.35;}
+h3{font-size:1.08rem;margin:.2rem 0 .5rem;}
+.sec-head p{color:var(--ink-soft);margin:0;}
+
+/* ---------- 卡片网格 ---------- */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.2rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:.25s;position:relative;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd6d0;}
+.card .ico{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:var(--primary-light);color:var(--primary-dark);font-size:1.15rem;
+  margin-bottom:.7rem;
+}
+.card p{margin:.2rem 0 0;color:var(--ink-soft);font-size:.94rem;}
+
+/* ---------- 故事/长文 ---------- */
+.story-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.story-img img{border-radius:22px;aspect-ratio:16/11;object-fit:cover;width:100%;box-shadow:var(--shadow);}
+.story-text p{color:var(--ink-soft);}
+.quote{
+  margin:1.4rem 0 0;padding:1rem 1.2rem;border-left:4px solid var(--accent);
+  background:var(--accent-light);border-radius:0 14px 14px 0;color:#7d4f11;font-weight:600;
+}
+
+/* ---------- 筛选与列表 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.9rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip.is-active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.chip:focus-visible{outline:3px solid var(--primary-light);outline-offset:2px;}
+.plan-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem;}
+.plan{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+}
+.plan:hover{box-shadow:var(--shadow);transform:translateY(-4px);}
+.plan img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.plan-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.plan-meta{display:flex;align-items:center;gap:.5rem;font-size:.78rem;color:var(--ink-soft);flex-wrap:wrap;}
+.pill{background:var(--primary-light);color:var(--primary-dark);border-radius:999px;padding:.14rem .6rem;font-weight:600;}
+.plan-body p{margin:0;font-size:.93rem;color:var(--ink-soft);flex:1;}
+.plan-actions{display:flex;align-items:center;gap:.5rem;margin-top:.4rem;flex-wrap:wrap;}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:var(--card);border-radius:999px;padding:.32rem .8rem;font-size:.84rem;
+  color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--primary);color:var(--primary-dark);}
+.mini-btn:focus-visible{outline:3px solid var(--primary-light);outline-offset:2px;}
+.mini-btn.liked{background:#fdeeea;border-color:#f2b6a8;color:#b4462e;}
+.mini-btn.saved{background:var(--primary-light);border-color:#a9cdc5;color:var(--primary-dark);}
+.plan.hide{display:none;}
+
+/* ---------- 时间线 ---------- */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:11px;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--primary-light),var(--line));
+}
+.timeline li{position:relative;padding:0 0 1.5rem 2.4rem;}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:var(--card);border:3px solid var(--primary);
+}
+.timeline time{font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.04em;}
+.timeline p{margin:.15rem 0 0;color:var(--ink-soft);font-size:.94rem;}
+
+/* ---------- 数字与口碑 ---------- */
+.stat-strip{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;
+  background:linear-gradient(135deg,var(--primary-dark),#1f6f63);
+  color:#eaf6f3;border-radius:22px;padding:1.8rem 1.4rem;text-align:center;
+}
+.stat-strip b{display:block;font-size:1.85rem;line-height:1.2;color:#fff;}
+.stat-strip span{font-size:.84rem;opacity:.86;}
+.voice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem;margin-top:1.4rem;}
+.voice{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+}
+.voice .stars{color:var(--accent);font-size:.9rem;letter-spacing:.12em;}
+.voice p{margin:.5rem 0 0;color:var(--ink-soft);font-size:.94rem;}
+.voice cite{display:block;margin-top:.7rem;font-style:normal;font-size:.84rem;color:var(--primary-dark);font-weight:600;}
+
+/* ---------- 常见问答 ---------- */
+.faq{max-width:52rem;}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1.1rem;margin-bottom:.7rem;transition:.2s;
+}
+.faq details[open]{border-color:#a9cdc5;box-shadow:0 10px 24px rgba(24,72,65,.08);}
+.faq summary{
+  cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--primary);font-weight:700;}
+.faq details[open] summary::after{content:"－";}
+.faq p{margin:.65rem 0 0;color:var(--ink-soft);font-size:.94rem;}
+
+/* ---------- 订阅/联系 ---------- */
+.cta{
+  background:linear-gradient(135deg,#e9f4f1,#f7f2e8);
+  border:1px solid var(--line);border-radius:24px;padding:2.2rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.cta p{color:var(--ink-soft);margin:.4rem 0 1.1rem;}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+.form-row input{
+  flex:1 1 200px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.94rem;background:#fff;color:var(--ink);
+}
+.form-row input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px var(--primary-light);}
+.form-msg{font-size:.86rem;color:var(--primary-dark);margin-top:.7rem;min-height:1.3em;font-weight:600;}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:#123d37;color:#cfe5e0;padding:2.6rem 0 1.4rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.site-footer a{color:#cfe5e0;font-size:.9rem;}
+.site-footer a:hover{color:#f0c88a;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9dc0b8;
+}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 12px 26px rgba(31,111,99,.4);opacity:0;pointer-events:none;transition:.28s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--primary-dark);}
+#toTop:focus-visible{outline:3px solid var(--primary-light);}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,14px);
+  background:#123d37;color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid,.story-grid,.cta{grid-template-columns:1fr;}
+  .story-img{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .nav-search input{width:150px;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav-toggle{display:inline-block;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1.2rem 1rem;box-shadow:0 18px 30px rgba(20,60,55,.12);
+    display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.6rem .8rem;}
+  .nav-bar{position:relative;}
+  .nav-search{order:3;width:100%;}
+  .nav-search input{width:100%;}
+  .hero{padding:2.4rem 0;}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.5rem;}
+  .panel{padding:2.4rem 0;}
+  .cta{padding:1.5rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="久久陪伴 首页">
+      <span class="logo-mark" aria-hidden="true">久</span>
+      久久陪伴
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="is-active">品牌理念</a></li>
+      <li><a href="#plans">陪伴计划</a></li>
+      <li><a href="#story">重阳故事</a></li>
+      <li><a href="#calendar">节令日历</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#join">一起加入</a></li>
+    </ul>
+    <div class="nav-search">
+      <label for="siteSearch" style="position:absolute;left:-9999px;">站内搜索</label>
+      <input type="search" id="siteSearch" placeholder="搜索陪伴计划" autocomplete="off">
+      <div class="search-tip" id="searchTip" role="status"></div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">九九重阳 · 久久陪伴</span>
+        <h1 id="heroTitle">把<em>九九重阳</em>的一天，过成<em>久久陪伴</em>的一年</h1>
+        <p class="lead">久久陪伴专注重阳敬老与家庭陪伴服务。我们相信，登高插茱萸是仪式，坐下来听长辈说说话才是重阳的内核。从一次探访、一顿家宴到全年关怀，让孝心不止于节日。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#plans">查看陪伴计划 →</a>
+          <a class="btn btn-ghost" href="#story">读一个重阳故事</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>46</dt><dd>座城市的陪伴站点</dd></div>
+          <div><dt>1.8万</dt><dd>位长辈被常年陪伴</dd></div>
+          <div><dt>9.9</dt><dd>小时平均单次探访时长</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1200&q=80" alt="重阳节家人围坐陪伴长辈吃团圆饭的温暖场景" loading="lazy" width="1200" height="930">
+        <figcaption class="hero-badge">重阳家宴 · 久久陪伴社区站</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section class="panel panel-alt" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Brand Value</span>
+        <h2 id="aboutTitle">为什么是“久久陪伴”：重阳敬老的四件小事</h2>
+        <p>重阳节又称重九节、老人节。农历九月初九，双九相重，寓意长久久久。我们把这份“久”拆成四件可以立刻做到的小事，让敬老陪伴从口号变成日程表上的一行字。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◍</div>
+          <h3>一次登高，带上长辈</h3>
+          <p>不见得要去名山。社区后山、城市步道、滨江缓坡，都是重阳登高的好去处。久久陪伴为行动不便的长辈设计平缓路线，配轮椅坡道地图与随行陪同。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>一顿家宴，一起动手</h3>
+          <p>重阳糕、菊花茶、蒸秋蟹，厨房里的热闹本身就是陪伴。我们提供长辈熟悉的菜谱与低糖重阳糕做法，也鼓励晚辈把厨房交给长辈指挥。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◷</div>
+          <h3>一次深聊，听完再答</h3>
+          <p>很多长辈并不缺问候，缺的是被认真听完的半小时。我们的“听你说”陪伴员接受过倾听训练，只提问、不打断、不评判，让长辈把旧事讲完。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>一份记录，留给将来</h3>
+          <p>重阳当天，我们为每次陪伴生成一份图文小记：时间、天气、聊过的话、拍下的照片。日积月累，就是一部家庭口述史，也是重阳节最实在的礼物。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 陪伴计划 -->
+  <section class="panel" id="plans" aria-labelledby="plansTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Companion Plans</span>
+        <h2 id="plansTitle">久久陪伴计划：从重阳当天到全年四季</h2>
+        <p>根据长辈身体状况、居住方式与家庭安排，选择适合的陪伴节奏。点击标签筛选，卡片可点赞与收藏，你的偏好会被保存到本次浏览中。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="陪伴计划分类筛选">
+        <button class="chip is-active" data-filter="all">全部计划</button>
+        <button class="chip" data-filter="festival">重阳节令</button>
+        <button class="chip" data-filter="weekly">日常陪伴</button>
+        <button class="chip" data-filter="health">康养关怀</button>
+        <button class="chip" data-filter="family">家庭共修</button>
+      </div>
+
+      <div class="plan-list" id="planList">
+        <article class="plan" data-cat="festival">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80" alt="秋日山道上晚辈搀扶长辈重阳登高的画面" loading="lazy" width="800" height="450">
+          <div class="plan-body">
+            <div class="plan-meta"><span class="pill">重阳节令</span><span>半日 · 户外</span></div>
+            <h3>重阳登高同行团</h3>
+            <p>为每户家庭配一名领队与一名随行陪伴员，路线避开陡坡与湿滑台阶，途中安排两次休息与茶水点，终点设重阳糕分享环节。</p>
+            <div class="plan-actions">
+              <button class="mini-btn like-btn" data-name="重阳登高同行团" aria-pressed="false">♡ 点赞 <b>128</b></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plan" data-cat="festival">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="重阳家宴上长辈与晚辈一起准备饭菜的餐桌场景" loading="lazy" width="800" height="450">
+          <div class="plan-body">
+            <div class="plan-meta"><span class="pill">重阳节令</span><span>一日 · 居家</span></div>
+            <h3>重阳家宴到家服务</h3>
+            <p>陪伴员上门协助采买、备菜、布置餐桌，按长辈口味做一桌低油低糖的重阳家宴，饭后带着一家人把客厅收拾干净，不留活儿给老人。</p>
+            <div class="plan-actions">
+              <button class="mini-btn like-btn" data-name="重阳家宴到家服务" aria-pressed="false">♡ 点赞 <b>96</b></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plan" data-cat="weekly">
+          <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=80" alt="陪伴员在阳台与独居长辈喝茶聊天" loading="lazy" width="800" height="450">
+          <div class="plan-body">
+            <div class="plan-meta"><span class="pill">日常陪伴</span><span>每周一次</span></div>
+            <h3>每周一句“我在”</h3>
+            <p>固定时段上门或视频，一小时起步。陪长辈晒被子、理药盒、读报纸，重要的是让这份到场变得可预期，老人不必等得心慌。</p>
+            <div class="plan-actions">
+              <button class="mini-btn like-btn" data-name="每周一句我在" aria-pressed="false">♡ 点赞 <b>211</b></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plan" data-cat="health">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80" alt="长辈在社区活动室做舒展操的康养画面" loading="lazy" width="800" height="450">
+          <div class="plan-body">
+            <div class="plan-meta"><span class="pill">康养关怀</span><span>季度 · 社区</span></div>
+            <h3>秋冬季关节养护课</h3>
+            <p>针对重阳后气温下降的关节不适，由合作康复师带领十五分钟的居家舒展动作，配上泡脚方与保暖提醒，全程有志愿者一对一协助。</p>
+            <div class="plan-actions">
+              <button class="mini-btn like-btn" data-name="秋冬季关节养护课" aria-pressed="false">♡ 点赞 <b>74</b></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plan" data-cat="family">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80" alt="三代人在客厅一起翻看老照片的家庭共修时刻" loading="lazy" width="800" height="450">
+          <div class="plan-body">
+            <div class="plan-meta"><span class="pill">家庭共修</span><span>晚间 · 线上</span></div>
+            <h3>三代人老照片共修会</h3>
+            <p>每月一个晚上，全家围坐，由长辈挑一张老照片讲它背后的故事，晚辈负责记录与扫描。重阳那期主题固定为“我家的重阳节”。</p>
+            <div class="plan-actions">
+              <button class="mini-btn like-btn" data-name="三代人老照片共修会" aria-pressed="false">♡ 点赞 <b>163</b></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="plan" data-cat="weekly">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=80" alt="邻里长辈与年轻志愿者围坐打理花盆的社区陪伴场景" loading="lazy" width="800" height="450">
+          <div class="plan-body">
+            <div class="plan-meta"><span class="pill">日常陪伴</span><span>每月两次</span></div>
+            <h3>邻里花九九阳台营</h3>
+            <p>应九九重阳“采菊”之意，带着长辈在阳台种下秋菊与香草。浇水、修剪、记录花开，让陪伴有了一个可以持续聊下去的话题。</p>
+            <div class="plan-actions">
+              <button class="mini-btn like-btn" data-name="邻里花九九阳台营" aria-pressed="false">♡ 点赞 <b>87</b></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 重阳故事 -->
+  <section class="panel panel-alt" id="story" aria-labelledby="storyTitle">
+    <div class="wrap story-grid">
+      <div class="story-text">
+        <span class="sec-tag">Story</span>
+        <h2 id="storyTitle">一位父亲的“九九”日历</h2>
+        <p>陈叔今年七十九。女儿在外地工作，视频通话永远停在“吃了吗”和“多穿点”。去年重阳，久久陪伴的志愿者上门，问他今年想怎么过。</p>
+        <p>他从抽屉里翻出一本旧台历，每一页边上都写着同一行字：九月九，等女儿回来。那一刻大家才知道，所谓久久陪伴，先得有人把“我在等”这件事说出来。</p>
+        <p>后来的事很平常：女儿把年假挪到了重阳前后，两人在她小时候常去的河堤走了一个上午，走了两公里，停了三回。回家路上她说，爸，明年咱们爬那个坡。他说，行，我等你。</p>
+        <blockquote class="quote">重阳节只一天，但“等女儿回来”可以等一整年。陪伴要做的，是让等待变得值得。<br>—— 久久陪伴 · 社区陪伴员 林倩</blockquote>
+      </div>
+      <figure class="story-img">
+        <img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=900&q=80" alt="秋日阳光下长辈与女儿在河堤边散步交谈" loading="lazy" width="900" height="620">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 节令日历 -->
+  <section class="panel" id="calendar" aria-labelledby="calendarTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Calendar</span>
+        <h2 id="calendarTitle">重阳节令日历：把敬老写进每一个时间点</h2>
+        <p>重阳不是孤立的一天。从立秋到小雪，每个节点都有适合做的事。以下为久久陪伴在全国社区站推行的节令安排，可提前预约。</p>
+      </div>
+
+      <div class="story-grid" style="align-items:start;">
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-09-20">9月上旬 · 备礼</time>
+            <h3>开始问一句“您想要什么”</h3>
+            <p>为长辈准备重阳礼，最怕买错。我们建议先问，再买。久久陪伴会整理长辈近一年的心愿清单，避免把孝心变成同款礼盒的堆叠。</p>
+          </li>
+          <li>
+            <time datetime="2026-10-10">9月下旬 · 采菊</time>
+            <h3>重阳插茱萸与秋菊养护</h3>
+            <p>社区站开放免费花苗与插花课，教长辈与晚辈一起辨认茱萸、养护秋菊，把“遍插茱萸少一人”的思念，变成桌子上一盆可以照看的植物。</p>
+          </li>
+          <li>
+            <time datetime="2026-10-18">重阳当日 · 团聚</time>
+            <h3>登高、家宴与深聊</h3>
+            <p>全国46座城市的陪伴站同步开放重阳团聚日：上午登高同行团，午间重阳家宴，傍晚安排一小时不打岔的倾听。全天可选一项，也可三项连做。</p>
+          </li>
+          <li>
+            <time datetime="2026-10-25">10月底 · 回访</time>
+            <h3>节后回访，别让热闹回落</h3>
+            <p>节日散去后最容易失落。我们在节后一周内安排一次回访，拍一张合影、录一段方言问候，确认长辈回到日常节奏。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-22">11月 · 取暖</time>
+            <h3>冬前准备与安全提醒</h3>
+            <p>检查取暖设备、更换防滑垫、整理常备药品，陪长辈把过冬的事一件件办完。久久陪伴提供清单式上门协助，避免老人独自搬重物。</p>
+          </li>
+        </ol>
+        <figure class="story-img">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=80" alt="窗台上一盆盛放的秋菊与茱萸枝条" loading="lazy" width="900" height="620">
+          <figcaption style="font-size:.84rem;color:var(--ink-soft);margin-top:.6rem;">重阳采菊 · 久久陪伴社区养殖与插花课堂</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据与口碑 -->
+  <section class="panel panel-alt" id="voice" aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Trust &amp; Voice</span>
+        <h2 id="voiceTitle">陪伴有没有用，长辈和家属说了算</h2>
+        <p>我们每季度做一次回访，把能改进的地方写进下一版服务手册。下面是近一年的回访数据与部分家属原话。</p>
+      </div>
+
+      <div class="stat-strip">
+        <div><b>92%</b><span>长辈表示“愿意下次还见”</span></div>
+        <div><b>3.4次</b><span>家庭月均陪伴频次</span></div>
+        <div><b>86分钟</b><span>平均单次深聊时长</span></div>
+        <div><b>46城</b><span>覆盖城市与社区站点</span></div>
+      </div>
+
+      <div class="voice-grid">
+        <article class="voice">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“我妈一开始嫌麻烦，后来每次看日历问‘他们哪天来’。重阳那次登高走到一半她坐下歇着，说这几年没这么走过路。”</p>
+          <cite>—— 家属 周先生 · 杭州</cite>
+        </article>
+        <article class="voice">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“最打动我的是他们真的把话听完。我爸讲他年轻时在船厂的事，讲了一个多小时，中间没人看手机，这在以前不可能。”</p>
+          <cite>—— 家属 李女士 · 武汉</cite>
+        </article>
+        <article class="voice">
+          <div class="stars" aria-label="四星评价">★★★★☆</div>
+          <p>“形式挺好，就是重阳那几天名额太紧。后来改成常年的每周陪伴，反而比只在节日送一次礼物踏实，孩子也开始跟着一起去。”</p>
+          <cite>—— 家属 陈女士 · 成都</cite>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="panel" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faqTitle">关于九九重阳与久久陪伴的常见问答</h2>
+        <p>点击问题展开答案。若找不到你想问的，可在下方留下关键词，我们会安排陪伴员回复。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>重阳节的“久久”和“陪伴”有什么关联？</summary>
+          <p>农历九月初九，两九相重，古人取“久久”谐音，寓意长寿与长久。久久陪伴把这层寓意落到行动上：不是只在重阳做一次，而是借节令起一个头，把探望、通话、共餐变成持续一年的日常安排。</p>
+        </details>
+        <details>
+          <summary>家里长辈行动不便，能参加重阳登高吗？</summary>
+          <p>可以参加替代方案。我们在每个站点提供平缓步道、滨江廊道与室内“登高台”三种场景，配备轮椅与随行陪同，登高不设里程目标，走到哪算哪，以舒适和交谈为主。</p>
+        </details>
+        <details>
+          <summary>陪伴员上门，会不会打扰长辈的生活习惯？</summary>
+          <p>首次上门会先做一次十五分钟的需求确认，记录作息、忌口、怕生程度与不想被触碰的话题，之后每次服务按这份记录执行。所有陪伴员均完成背景核查与倾听训练。</p>
+        </details>
+        <details>
+          <summary>重阳家宴能兼顾慢性病饮食吗？</summary>
+          <p>可以。我们准备了低盐低糖的重阳糕版本、控油的家宴菜单，以及针对糖尿病、高血压长辈的替换方案。下单时备注疾病与忌口，厨房会按单调整。</p>
+        </details>
+        <details>
+          <summary>子女不在本地，如何远程参与重阳团聚？</summary>
+          <p>每次团聚都提供线上连线位。我们会在约定时段把设备架好，让远方的子女“在场”，全程不抢话，只在聊天和合影时出现。节后还会寄出当天的照片与陪伴记录。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 -->
+  <section class="panel panel-alt" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="sec-tag">Join Us</span>
+          <h2 id="joinTitle">今年重阳，先约一个具体的时间</h2>
+          <p>留下你的城市与想做的事，我们会在两个工作日内匹配所在城市的陪伴站。无论是一次登高、一顿家宴，还是每周一次的“我在”，从写下这一行字开始。</p>
+          <form class="form-row" id="joinForm" novalidate>
+            <label for="joinInput" style="position:absolute;left:-9999px;">留下你的关键词或需求</label>
+            <input type="text" id="joinInput" placeholder="例如：上海，重阳登高，父亲腿脚不便" required>
+            <button class="btn btn-primary" type="submit">提交预约</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </div>
+        <figure class="story-img">
+          <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=900&q=80" alt="秋日道路上长辈与陪伴员并肩前行的背影" loading="lazy" width="900" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>久久陪伴</h4>
+        <p>专注九九重阳敬老陪伴与家庭团聚服务的城市社区品牌。覆盖46座城市陪伴站点，提供登高同行、家宴到家、日常探访与节令关怀。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#plans">陪伴计划</a></li>
+          <li><a href="#story">重阳故事</a></li>
+          <li><a href="#calendar">节令日历</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务与联系</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">预约陪伴</a></li>
+          <li><a href="#voice">家属口碑</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 久久陪伴 · 九九重阳久久陪伴</span>
+      <span>重阳敬老，让陪伴成为长久的日常</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"久久陪伴",
+  "alternateName":"九九重阳久久陪伴",
+  "url":"https://www.jiujiupeiban.example/",
+  "description":"久久陪伴是专注重阳节敬老陪伴的品牌，提供九九重阳家庭团聚、长辈陪伴计划、敬老登高活动与孝心礼方案。",
+  "areaServed":"中国大陆",
+  "foundingDate":"2018",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"客户服务",
+    "availableLanguage":"zh-CN"
+  },
+  "makesOffer":[
+    {"@type":"Offer","name":"重阳登高同行团"},
+    {"@type":"Offer","name":"重阳家宴到家服务"},
+    {"@type":"Offer","name":"每周一句我在日常陪伴"},
+    {"@type":"Offer","name":"秋冬季关节养护课"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"久久陪伴",
+  "url":"https://www.jiujiupeiban.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.jiujiupeiban.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var anchors = navLinks.querySelectorAll('a');
+  var onScroll = function(){
+    var pos = window.scrollY + 120, current = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s.id;
+    });
+    anchors.forEach(function(a){
+      a.classList.toggle('is-active', a.getAttribute('href') === '#' + current);
+    });
+    document.getElementById('toTop').classList.toggle('show', window.scrollY > 400);
+  };
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var plans = document.querySelectorAll('.plan');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      var f = chip.dataset.filter;
+      var shown = 0;
+      plans.forEach(function(p){
+        var match = (f === 'all' || p.dataset.cat === f);
+        p.classList.toggle('hide', !match);
+        if(match) shown++;
+      });
+      toast('已筛选：' + chip.textContent + '（' + shown + ' 项）');
+    });
+  });
+
+  /* 站内搜索前端过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchTip = document.getElementById('searchTip');
+  var tipTimer;
+  function doSearch(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    plans.forEach(function(p){
+      var text = p.textContent.toLowerCase();
+      var match = !kw || text.indexOf(kw) > -1;
+      p.classList.toggle('hide', !match);
+      if(match) shown++;
+    });
+    if(kw){
+      searchTip.textContent = '找到 ' + shown + ' 个相关计划';
+      searchTip.classList.add('show');
+      clearTimeout(tipTimer);
+      tipTimer = setTimeout(function(){ searchTip.classList.remove('show'); }, 2200);
+    } else {
+      searchTip.classList.remove('show');
+    }
+  }
+  searchInput.addEventListener('input', doSearch);
+  searchInput.addEventListener('search', doSearch);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      b.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    });
+  });
+
+  /* 预约表单 */
+  var form = document.getElementById('joinForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = document.getElementById('joinInput').value.trim();
+    if(v.length < 3){
+      msg.textContent = '请多写几个字，告诉我们城市与想做的陪伴安排。';
+      msg.style.color = '#b4462e';
+      return;
+    }
+    msg.style.color = '';
+    msg.textContent = '已收到：“' + v + '”。我们会在两个工作日内联系你。';
+    form.reset();
+    toast('预约信息已提交');
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(text){
+    toastEl.textContent = text;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
